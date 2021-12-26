@@ -41,7 +41,7 @@ Invalid control character at: line 4 column 48 (char 86)
 ```
 This means that there is an invalid character in the fourth line.
 Now either unzip the file, or view its contents with a program like 7zip (or winrar _if you have a license key_)
-![img.png](img/pack_view.png)
+![img.png](https://github.com/spasskopf/Pack-Tools/blob/master/img/pack_view.png)
 As you can see the String in line 4 contains a line break, which is invalid.
 Remove the line break, save the file and zip it again if you unzipped it.
 This should fix the problem.
