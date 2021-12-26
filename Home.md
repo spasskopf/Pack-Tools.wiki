@@ -1,5 +1,6 @@
 Welcome to the Pack-Tools wiki!
+
 Contents:
-* Cleaning Pack names
 * Checking resource packs for invalid pack.mcmeta files
-* Usage
+
+Information about other tools can be found in the [README File](https://github.com/spasskopf/Pack-Tools/blob/master/README.MD)
